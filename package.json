@@ -1,0 +1,42 @@
+{
+  "name": "playstore-review-responder",
+  "version": "0.1.0",
+  "description": "Open-source Google Play review responder with OpenAI-compatible AI endpoints",
+  "type": "module",
+  "bin": {
+    "playstore-review-responder": "./src/cli.js"
+  },
+  "files": [
+    "src",
+    "config",
+    ".env.example",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "init": "node src/cli.js init",
+    "setup": "node src/cli.js setup",
+    "validate": "node src/cli.js validate",
+    "start": "node src/cli.js run",
+    "daemon": "node src/cli.js daemon",
+    "run:once": "node src/cli.js run",
+    "preview": "node src/cli.js preview"
+  },
+  "keywords": [
+    "google-play",
+    "reviews",
+    "openai-compatible",
+    "automation",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "google-auth-library": "^9.15.1",
+    "googleapis": "^137.1.0",
+    "node-cron": "^3.0.3"
+  }
+}

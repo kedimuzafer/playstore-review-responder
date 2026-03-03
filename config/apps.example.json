@@ -1,0 +1,15 @@
+{
+  "apps": [
+    {
+      "enabled": true,
+      "name": "My App",
+      "packageName": "com.example.myapp",
+      "replyStyle": "Warm, concise, helpful",
+      "appPurpose": "Language learning app",
+      "storePositioning": "Learn faster with short daily lessons",
+      "ratingGoal": "Increase user trust and retention",
+      "supportEmail": "support@example.com",
+      "metadataLanguages": ["en-US", "tr-TR"]
+    }
+  ]
+}
