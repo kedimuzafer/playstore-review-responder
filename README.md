@@ -16,6 +16,42 @@ Open-source CLI to auto-reply to Google Play reviews using any OpenAI-compatible
 npx playstore-review-responder setup
 ```
 
+## Hizli Kurulum (Turkce)
+
+```bash
+npx playstore-review-responder setup
+```
+
+Kurulum sihirbazi sirasiyla sunlari sorar:
+
+- AI provider (OpenAI / OpenRouter / Custom)
+- OpenAI-compatible `base_url`, `api_key`, `model`
+- Google Play service account JSON yolu
+- destek e-postasi
+- gunluk calisma saatleri + saat dilimi
+- Play hesabindaki uygulamalari otomatik cekme
+
+Sonrasinda olusan dosyalar:
+
+- `.env`
+- `config/apps.json`
+- `data/`
+- `.install-cron.sh` (opsiyonel)
+
+Kontrol ve calistirma:
+
+```bash
+npx playstore-review-responder validate
+npx playstore-review-responder preview
+npx playstore-review-responder run
+```
+
+Surekli calisma (scheduler):
+
+```bash
+npx playstore-review-responder daemon
+```
+
 Interactive setup asks for:
 
 - AI provider (OpenAI / OpenRouter / Custom)
